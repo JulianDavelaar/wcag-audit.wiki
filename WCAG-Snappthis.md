@@ -18,3 +18,10 @@ De interactieve elementen onderscheiden zich niet echt, het navigatie menu in de
 
 ##Headings & Landmarks  
 De headings en landmarks zijn goed, er is namelijk h1 en h2, zo kunnen gebruikers snel door de pagina heen zonder onnodige extras te horen zoals de datum.
+
+##Colour Contrast test
+<img width="592" height="868" alt="image" src="https://github.com/user-attachments/assets/41361788-97b1-45e1-9768-485f864a43ac" />
+<img width="602" height="865" alt="image" src="https://github.com/user-attachments/assets/eca8e585-57a9-43fb-bf1d-17b4f52b8c42" />
+<img width="612" height="859" alt="image" src="https://github.com/user-attachments/assets/8deb065b-0000-40d8-babc-d5b3814579dd" />
+Ik heb 3 verschillende contrast testen gedaan, de achtergrondkleuren van de header en body, de kleur van de body en tekst kleur en de kleur van de body en de groene tekst kleur.
+alleen het contrast van de groene tekst op de witte achtergrond is niet goed, het groen is te licht voor de al lichte achtergrond
