@@ -1,5 +1,6 @@
+<img width="592" height="382" alt="image" src="https://github.com/user-attachments/assets/4d7a645a-7578-49a3-b76c-e4f34f2cb3d6" />'
+
 #Lighthouse Accessibility test# 
-<img width="592" height="382" alt="image" src="https://github.com/user-attachments/assets/4d7a645a-7578-49a3-b76c-e4f34f2cb3d6" />
 'Links do not have a discernible name' dit houdt in dat namen van bepaalde links nog geen naam hebben die opgenoemd kan worden door de screenreader. 
 In de alt van deze links moet ik een naam zetten waar deze links naartoe leiden.
 
